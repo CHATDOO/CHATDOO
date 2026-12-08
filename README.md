@@ -1,99 +1,74 @@
-<div align="center">
+<h1 align="center">CHATDOO</h1>
 
-  <!-- HEADER WAVE BANNER -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,65:161b22,100:1f6feb&height=120&section=header" width="100%"/>
+<p align="center">
+  Modder and game server host from France.<br>
+  Cyberpunk 2077 mods · Minecraft servers and plugins · Assetto Corsa · RXCORP
+</p>
 
-  <h1>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="38" style="vertical-align: middle;" />
-    Salem Assadi
-  </h1>
+<p align="center">
+  <a href="https://www.nexusmods.com/profile/CHATDOO/mods"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus%20Mods-all%20my%20mods-da8e35?style=flat-square"></a>
+  <a href="https://discord.gg/crmDT47qNx"><img alt="Discord" src="https://img.shields.io/badge/Discord-support%20%26%20news-5865f2?style=flat-square&logo=discord&logoColor=white"></a>
+  <a href="https://chatdoo.rxcorp.me"><img alt="Links" src="https://img.shields.io/badge/chatdoo.rxcorp.me-all%20links-1f6feb?style=flat-square"></a>
+  <a href="https://rxcorp.me"><img alt="RXCORP" src="https://img.shields.io/badge/RXCORP-game%20servers-0d1117?style=flat-square"></a>
+</p>
 
-  <p align="center">
-    <a href="https://github.com/CHATDOO">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=38&lines=Systems+Architect+%7C+Game+Infrastructure+Specialist;High-Availability+Pterodactyl+Wings+(Wine%2FProton);Assetto+Corsa+Evo+%C2%B7+FiveM+Gen9+%C2%B7+BeamMP;Proxmox+VE+8.x+%C2%B7+LXC+Clusters+%C2%B7+Low-Latency+Kernels;Autonomous+AI+Agents+%26+Distributed+Automation" alt="Salem Typing Bio" />
-    </a>
-  </p>
+---
 
-  <p align="center">
-    <a href="https://github.com/CHATDOO">
-      <img src="https://img.shields.io/badge/GitHub-CHATDOO-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" />
-    </a>
-    <a href="https://hub.docker.com/u/shadowyt">
-      <img src="https://img.shields.io/badge/Docker_Hub-shadowyt-161b22?style=for-the-badge&logo=docker&logoColor=58a6ff" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=CHATDOO&color=58a6ff&style=for-the-badge&label=VISITORS" />
-  </p>
+## Cyberpunk 2077
 
-</div>
+Everything is on [Nexus Mods](https://www.nexusmods.com/profile/CHATDOO/mods).
 
-<br/>
+**Radio**
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="26" style="vertical-align: middle;" /> System Architecture & Diagnostics
+| Mod | What it does |
+|---|---|
+| [Spotify Radio](https://www.nexusmods.com/cyberpunk2077/mods/38075) | Your Spotify, live on the in-game radio |
+| [Music Radio](https://www.nexusmods.com/cyberpunk2077/mods/38098) | Any music app on your PC, live on the radio |
 
-```yaml
-Host         : edge-cluster-01.salem.lan
-Hypervisor   : Proxmox VE 8.x · LXC Cluster Orchestration · Bare-Metal
-Runtime      : Pterodactyl Wings · Custom Wine/Proton Emulation Layers
-Sim/Game     : Assetto Corsa Evo · FiveM GTA V Gen9 · BeamNG CareerMP
-OS Kernel    : Debian 12 (Low-Latency Preempt-RT Tuning)
-Automation   : Autonomous AI Agents · Event Telemetry & CI/CD Pipelines
-Docker Hub   : hub.docker.com/u/shadowyt
-Directive    : Architecting zero-downtime, low-jitter game ecosystems.
-```
+**New worlds**
 
-<br/>
+| Mod | What it does |
+|---|---|
+| [Extended World Framework](https://www.nexusmods.com/cyberpunk2077/mods/38473) | New lands beyond the map |
+| [Beyond Worlds — Novigrad](https://www.nexusmods.com/cyberpunk2077/mods/38476) | A medieval open world |
+| [Beyond Worlds — Hong Kong](https://www.nexusmods.com/cyberpunk2077/mods/39297) | A whole neon city |
+| [Living World Framework](https://www.nexusmods.com/cyberpunk2077/mods/38556) | Townsfolk for any map |
+| [Story Maker](https://www.nexusmods.com/cyberpunk2077/mods/38474) | Write your own stories in game |
+| [Rideable Horse](https://www.nexusmods.com/cyberpunk2077/mods/38554) | Call, mount and gallop |
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="26" style="vertical-align: middle;" /> Flagship Engineering Projects
+**Cars**
 
-| Project | Description | Architecture & Stack | Link |
-| :--- | :--- | :--- | :---: |
-| 🏎️ **Assetto Corsa Evo Egg** | Production Pterodactyl egg engineered for AC Evo dedicated servers with Proton/Wine compatibility layers for Linux. | `Pterodactyl` `Wine/Proton` `Docker` | [**Repository**](https://github.com/CHATDOO/acevo-server) |
-| 🚔 **FiveM GTA V Gen9 Egg** | High-performance Pterodactyl egg for FiveM Gen9 builds with native `sv_enforceGameBuild`, txAdmin, and automated artifact pipelines. | `FiveM` `txAdmin` `Shell` | [**Repository**](https://github.com/CHATDOO/Pterodactyl-Egg-FiveM-GTA-V-EnhancedEdition) |
-| 🚗 **BeamNG CareerMP** | Multiplayer synchronization framework bringing singleplayer Career Mode progression into BeamMP dedicated servers. | `Lua` `BeamMP` `Multiplayer` | [**Repository**](https://github.com/CHATDOO/CareerMP) |
-| 🎮 **rx-Launcher** | Modular desktop game client featuring sandboxed instance isolation and automated dependency resolution. | `Electron` `Node.js` `Sandbox` | [**Repository**](https://github.com/CHATDOO/rx-Launcher) |
+| Mod | What it does |
+|---|---|
+| [Peugeot 406 Taxi Rework](https://www.nexusmods.com/cyberpunk2077/mods/37426) | The white cab, fully reworked |
+| [Citroën 2CV](https://www.nexusmods.com/cyberpunk2077/mods/37916) | The French "Deuche" in Night City |
+| [BMW M3 Touring](https://www.nexusmods.com/cyberpunk2077/mods/38083) | Animated dash and infotainment |
+| [Peugeot 205 Rallye](https://www.nexusmods.com/cyberpunk2077/mods/38021) | The 1991 hot hatch |
 
-<br/>
+**Tools**
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="26" style="vertical-align: middle;" /> Tech Arsenal & Tools
+| Mod | What it does |
+|---|---|
+| [Debug Draw Viewer](https://www.nexusmods.com/cyberpunk2077/mods/37581) | See hitboxes and navmesh in game |
+| Redline Studio | A desktop app to build car mods: import, set up in a 3D workshop, build, test in game *(in development)* |
 
-<div align="center">
+## Minecraft
 
-  <p><strong>Infrastructure, Hypervisors & Cloud</strong></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=proxmox,docker,linux,debian,ubuntu,nginx,cloudflare,git,github&theme=dark" />
-  </p>
+- **Arcadia** — a public Create × Cobblemon server with its own mod, world, launcher and website *(in development)*
+- **RXLauncher** — the launcher for RXCORP servers: one server code, one click, mods and Java install themselves
+- **Paper plugins** for server owners — staff tools, chat games, buy orders, AFK rewards *(coming soon)*
 
-  <p><strong>Languages, Runtimes & Frameworks</strong></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=python,cs,ts,js,nodejs,electron,lua,bash&theme=dark" />
-  </p>
+## Assetto Corsa
 
-  <p><strong>Automation, AI & Databases</strong></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=pytorch,mysql,redis,postman,vscode&theme=dark" />
-  </p>
+- **Car Radio** — your own music in the car, with steering wheel buttons
+- **Drift Session** — records a drift session (video, telemetry, wheel) and sums it up
 
-</div>
+## RXCORP
 
-<br/>
+[rxcorp.me](https://rxcorp.me) — game server hosting: Minecraft, FiveM, Assetto Corsa, Palworld, Valheim and more.
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="26" style="vertical-align: middle;" /> Telemetry & Activity Metrics
+---
 
-<div align="center">
-  <a href="https://github.com/CHATDOO">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=CHATDOO&show_icons=true&theme=tokyonight&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="165" alt="Salem's GitHub Stats" />
-  </a>
-  <a href="https://github.com/CHATDOO">
-    <img src="https://streak-stats.demolab.com/?user=CHATDOO&theme=dark&border_color=30363d&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" height="165" alt="Salem's GitHub Streak" />
-  </a>
-  <br/><br/>
-  <a href="https://github.com/CHATDOO">
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=CHATDOO&layout=compact&theme=tokyonight&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" alt="Salem's Top Languages" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,65:161b22,100:1f6feb&height=90&section=footer" width="100%"/>
-</div>
+<p align="center">
+  Questions, bug reports, ideas → <a href="https://discord.gg/crmDT47qNx">Discord</a>
+</p>
