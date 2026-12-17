@@ -14,6 +14,15 @@
 
 ---
 
+## Open source
+
+| Project | What it does |
+|---|---|
+| [SonarGG](https://github.com/CHATDOO/SonarGG) | Open-source virtual audio mixer, per-app routing and DSP suite for Windows — C# / .NET 8 WPF (MIT) |
+| [rxvoice](https://github.com/CHATDOO/rxvoice) | Real-time microphone noise suppression (DeepFilterNet 3) and voice processing core for Windows — Rust + C++ APO (MIT OR Apache-2.0) |
+
+---
+
 ## Cyberpunk 2077
 
 Everything is on [Nexus Mods](https://www.nexusmods.com/profile/CHATDOO/mods).
